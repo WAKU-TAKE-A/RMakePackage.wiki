@@ -1,24 +1,24 @@
-# �菇
-(1) Rtools���C���X�g�[�����܂�
-  �iRtools\bin�̃p�X��ʂ����Ɓj
+# 手順
+(1) Rtoolsをインストールします
+  （Rtools\binのパスを通すこと）
 
-(2) �ȉ��̃t�@�C��������̃t�H���_�ɂ��邱�Ƃ��m�F���܂�
-  * _DESCRIPTION.txt�iDESCRIPTION_FILE�j
-  * _INDEX.csv�iINDEX_FILE�j
-  * _Make_R-Package.r
-  * r�t�@�C���i�֐��̓������t�@�C���j
-  * rd�t�@�C���i�K�v�ł���΁j
+(2) 以下のファイルが同一のフォルダにあることを確認します
+  * _DESCRIPTION.txt（DESCRIPTION_FILE）
+  * _INDEX.csv（INDEX_FILE）
+  * _MakePackage.r
+  * rファイル（関数の入ったファイル）
+  * rdファイル（必要であれば）
 
-(3) �ȉ��̃t�@�C����K�؂ɏC�����Ă�������
-  * _DESCRIPTION.txt�iDESCRIPTION_FILE�j
-  * _INDEX.csv�iINDEX_FILE�j
-    - �p�b�P�[�W���̂̐�����Y��Ȃ�����
-    - �ŏI�s�����s���Ă��邱��
+(3) 以下のファイルを適切に修正してください
+  * _DESCRIPTION.txt（DESCRIPTION_FILE）
+  * _INDEX.csv（INDEX_FILE）
+    - パッケージ自体の説明を忘れないこと
+    - 最終行も改行していること
 
-(4) �Ǘ��Ҍ�����R���N�����܂�
+(4) 管理者権限でRを起動します
 
-(5) _MakePackage.r�����s���܂�
-  * �t�@�C�� �� R�R�[�h�̃\�[�X��Ǎ���
+(5) _MakePackage.rを実行します
+  * ファイル ⇒ Rコードのソースを読込み
 
-# ����
-* �����p�b�P�[�W�ɑ΂��čēx���s����ꍇ�́Aremove.packages()������ɁAR���ċN�����Ă���s���Ă��������B
+# 注意
+* 同じパッケージに対して再度実行する場合は、remove.packages()した後に、Rを再起動してから行ってください。
