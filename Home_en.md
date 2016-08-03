@@ -5,7 +5,7 @@
 (2) Make sure that the following files in the same folder.
   * _DESCRIPTION.txt (DESCRIPTION_FILE)
   * _INDEX.csv (INDEX_FILE)
-  * _Make_R-Package_**.r
+  * _MakePackage.r
   * r files
   * rd files (If necessary)
 
