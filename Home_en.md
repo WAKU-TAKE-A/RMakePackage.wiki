@@ -20,5 +20,6 @@
 (5) run _MakePackage.r
 
 # Remark
+* funcA.r, funcB.r and funcC.r are sample scripts for demo.
 * To run once again, restart R after run remove.packages().
 
