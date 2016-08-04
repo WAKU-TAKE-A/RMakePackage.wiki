@@ -1,4 +1,4 @@
-# How to make
+# How to make a package
 (1) Install "Rtools".
   (add the path of "Rtools\bin")
 
@@ -22,4 +22,3 @@
 # Remark
 * funcA.r, funcB.r and funcC.r are sample scripts for demo.
 * To run once again, restart R after run remove.packages().
-
