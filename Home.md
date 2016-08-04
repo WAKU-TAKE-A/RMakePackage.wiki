@@ -5,7 +5,7 @@
 (2) 以下のファイルが同一のフォルダにあることを確認します
   * _DESCRIPTION.txt
   * _INDEX.csv
-  * _MakePackage.r
+  * _RMakePackage.r
   * rファイル（作った関数の入ったもの）
   * rdファイル（ドキュメント、必要であれば）
 
@@ -17,7 +17,7 @@
 
 (4) 管理者権限でRを起動します
 
-(5) _MakePackage.rを実行します
+(5) _RMakePackage.rを実行します
   * ファイル ⇒ Rコードのソースを読込み
 
 # 注意
