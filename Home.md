@@ -2,6 +2,8 @@
 (1) Rtoolsをインストールします
   （Rtools\binのパスを通すこと）
 
+![MyJPG](https://github.com/WAKU-TAKE-A/RMakePackage/wiki/img/install_rtools_01.jpg)
+
 (2) 以下のファイルが同一のフォルダにあることを確認します
   * _DESCRIPTION.txt
   * _INDEX.csv
@@ -19,6 +21,8 @@
 
 (5) _RMakePackage.rを実行します
   * ファイル ⇒ Rコードのソースを読込み
+
+![MyGIF](https://github.com/WAKU-TAKE-A/RMakePackage/wiki/img/how_to_use_RMakePackage.gif)
 
 # 注意
 * funcA.r、funcB.r、funcC.rはデモ用サンプルスクリプトです。

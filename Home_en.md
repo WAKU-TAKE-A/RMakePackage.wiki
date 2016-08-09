@@ -19,6 +19,8 @@
 
 (5) run _RMakePackage.r
 
+![MyGIF](https://github.com/WAKU-TAKE-A/RMakePackage/wiki/img/how_to_use_RMakePackage.gif)
+
 # Remark
 * funcA.r, funcB.r and funcC.r are sample scripts for demo.
 * To run once again, restart R after run remove.packages().
