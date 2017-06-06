@@ -27,3 +27,4 @@
 # 注意
 * funcA.r、funcB.r、funcC.rはデモ用サンプルスクリプトです。
 * 再度実行する場合は、remove.packages() ⇒ Rの再起動をしてから行ってください。
+* winDialogTools.rは、私が昔に作成した簡易ダイアログ作成ツールです。
